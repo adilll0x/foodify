@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1025889000956",
+    "firebase_url": "https://waves-of-food-32e54-default-rtdb.firebaseio.com",
+    "project_id": "waves-of-food-32e54",
+    "storage_bucket": "waves-of-food-32e54.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1025889000956:android:ad3c5cc9f8b99977bf2679",
+        "android_client_info": {
+          "package_name": "com.foodify"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1025889000956-o4qa3pcunfec4tp86f18o70b352b4k5d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.foodify",
+            "certificate_hash": "229b2b853119019ca6b78d8bce4fd836c054236c"
+          }
+        },
+        {
+          "client_id": "1025889000956-4m0lpak72ctg8l796vu509cv74a73b52.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBw6nd-HUO2qtqdUudiDSyuafWfEpYdqkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1025889000956-4m0lpak72ctg8l796vu509cv74a73b52.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

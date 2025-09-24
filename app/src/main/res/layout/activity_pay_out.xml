@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PayOutActivity"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    >
+
+
+    <ImageButton
+        android:id="@+id/payout_back_button"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="left"
+        android:background="@null"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="30dp"
+
+        android:src="@drawable/arrow_leftt" />
+    <TextView
+        android:id="@+id/textView19"
+        android:layout_width="match_parent"
+        android:layout_height="31dp"
+        android:text="Edit "
+        android:textSize="24sp"
+        android:fontFamily="@font/yeon_sung"
+        android:textColor="@color/green"
+        android:gravity="center"
+
+        />
+
+    <LinearLayout
+        android:layout_width="325dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/profileditext"
+        android:elevation="2dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tv_py_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_weight="1"
+            android:width="30dp"
+            android:fontFamily="@font/yeon_sung"
+            android:text="Name"
+            android:textSize="20sp" />
+
+        <EditText
+            android:id="@+id/payout_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:ems="10"
+            android:hint="Enter Your Name"
+            android:textSize="14sp"
+            android:fontFamily="@font/lato"
+            android:inputType="text" />
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="325dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/profileditext"
+        android:elevation="2dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tv_py_address"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_weight="1"
+            android:width="30dp"
+            android:fontFamily="@font/yeon_sung"
+            android:text="Address"
+            android:textSize="20sp" />
+
+        <EditText
+            android:id="@+id/payout_address"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:ems="10"
+            android:hint="\n Enter Your Address\n"
+
+            android:textSize="14sp"
+            android:fontFamily="@font/lato"
+            android:inputType="textMultiLine" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="325dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/profileditext"
+
+        android:elevation="2dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tv_py_phone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_weight="1"
+            android:width="30dp"
+            android:fontFamily="@font/yeon_sung"
+            android:text="Phone"
+            android:textSize="20sp" />
+
+        <EditText
+            android:id="@+id/payout_phone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:ems="10"
+            android:hint="Enter Your Phone Number"
+            android:textSize="14sp"
+            android:fontFamily="@font/lato"
+            android:inputType="text" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="325dp"
+        android:layout_height="100dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/profileditext"
+        android:elevation="2dp"
+        android:gravity="center_vertical"
+        >
+        <TextView
+            android:id="@+id/tv_py_payment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_weight="1"
+            android:width="30dp"
+            android:fontFamily="@font/yeon_sung"
+            android:text="Payment"
+            android:textSize="20sp"
+            />
+
+        <ImageView
+            android:id="@+id/imageView5"
+            android:layout_width="100dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            app:srcCompat="@drawable/cashondelivery"
+
+            />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="325dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/profileditext"
+
+        android:elevation="2dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tv_py_amt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_weight="1"
+            android:width="30dp"
+            android:fontFamily="@font/yeon_sung"
+            android:text="Total Amount"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/total_final_amount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="₹350"
+            android:textSize="19sp"
+            android:fontFamily="@font/lato_bold"
+            android:textColor="@color/green"
+            android:gravity="end"
+            android:layout_marginRight="40dp"
+
+            />
+
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/place_order_btn"
+        android:layout_width="325dp"
+        android:layout_height="57dp"
+        android:text="Place My Order"
+        android:textSize="16sp"
+        android:fontFamily="@font/yeon_sung"
+        android:textColor="@color/green"
+        android:layout_marginTop="40dp"
+        android:gravity="center"
+        android:background="@drawable/proceed_btn"
+        android:elevation="2dp"
+
+        />
+
+
+</LinearLayout>

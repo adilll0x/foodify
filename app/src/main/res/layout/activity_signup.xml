@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SignupActivity">
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="91dp"
+        android:layout_height="92dp"
+        android:layout_marginTop="55dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/backkground_start_1" />
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:fontFamily="@font/yeon_sung"
+        android:gravity="center"
+        android:text="Waves Of Food"
+        android:textColor="#000000"
+        android:textSize="40sp"
+        app:layout_constraintEnd_toEndOf="@+id/imageView3"
+        app:layout_constraintStart_toStartOf="@+id/imageView3"
+        app:layout_constraintTop_toBottomOf="@+id/imageView3" />
+
+    <TextView
+        android:id="@+id/textView6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/lato_bold"
+        android:text="Deliver Favorite Food"
+        android:textColor="@color/green"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@+id/textView5"
+        app:layout_constraintStart_toStartOf="@+id/textView5"
+        app:layout_constraintTop_toBottomOf="@+id/textView5" />
+
+    <TextView
+        android:id="@+id/textView7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:fontFamily="@font/yeon_sung"
+        android:text="Sign Up Here"
+        android:textColor="@color/green"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/textView6"
+        app:layout_constraintStart_toStartOf="@+id/textView6"
+        app:layout_constraintTop_toBottomOf="@+id/textView6" />
+
+    <EditText
+        android:id="@+id/signup_name_edit"
+        android:layout_width="325dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/edittext_bg"
+        android:drawableLeft="@drawable/user_02"
+        android:drawablePadding="10dp"
+        android:ems="10"
+        android:fontFamily="@font/lato"
+        android:hint="Name"
+        android:paddingLeft="10dp"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@+id/textView7"
+        app:layout_constraintHorizontal_bias="0.461"
+        app:layout_constraintStart_toStartOf="@+id/textView7"
+        app:layout_constraintTop_toBottomOf="@+id/textView7" />
+
+    <EditText
+        android:id="@+id/signup_email_edit"
+        android:layout_width="325dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/edittext_bg"
+        android:drawableLeft="@drawable/mail_02"
+        android:drawablePadding="10dp"
+        android:ems="10"
+        android:fontFamily="@font/lato"
+        android:hint="Email Or Phone Number"
+        android:paddingLeft="10dp"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@+id/signup_name_edit"
+        app:layout_constraintStart_toStartOf="@+id/signup_name_edit"
+        app:layout_constraintTop_toBottomOf="@+id/signup_name_edit" />
+
+    <EditText
+        android:id="@+id/signup_pass_edit"
+        android:layout_width="325dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/edittext_bg"
+        android:drawableLeft="@drawable/lock_01"
+        android:drawablePadding="10dp"
+        android:ems="10"
+        android:fontFamily="@font/lato"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:paddingLeft="10dp"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@+id/signup_email_edit"
+        app:layout_constraintStart_toStartOf="@+id/signup_email_edit"
+        app:layout_constraintTop_toBottomOf="@+id/signup_email_edit" />
+
+
+    <TextView
+        android:id="@+id/textVisew8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/yeon_sung"
+        android:text="Or"
+
+        android:textSize="13sp"
+        app:layout_constraintEnd_toEndOf="@+id/signup_pass_edit"
+        app:layout_constraintStart_toStartOf="@+id/signup_pass_edit"
+        app:layout_constraintTop_toBottomOf="@+id/signup_pass_edit" />
+
+    <TextView
+        android:id="@+id/textView9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/yeon_sung"
+        android:text="Sign Up With"
+        android:textSize="20sp"
+
+
+        app:layout_constraintEnd_toEndOf="@+id/textVisew8"
+        app:layout_constraintStart_toStartOf="@+id/textVisew8"
+        app:layout_constraintTop_toBottomOf="@+id/textVisew8" />
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/signup_google_btn"
+        android:layout_width="152dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/button_bg"
+        android:drawableLeft="@drawable/google_icon_2"
+        android:drawablePadding="20dp"
+        android:fontFamily="@font/lato"
+        android:paddingLeft="20dp"
+        android:text="Google"
+        android:textAlignment="viewStart"
+        android:textAllCaps="false"
+        android:textSize="14sp"
+        style="@style/FlatButton"
+        app:layout_constraintEnd_toEndOf="@+id/signup_pass_edit"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toEndOf="@+id/signup_facebook_btn"
+        app:layout_constraintStart_toStartOf="@+id/textView9"
+        app:layout_constraintTop_toBottomOf="@+id/textView9" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/signup_facebook_btn"
+        android:layout_width="152dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/button_bg"
+        android:drawableLeft="@drawable/facebook_3_1"
+        android:drawablePadding="20dp"
+        android:fontFamily="@font/lato"
+        android:paddingLeft="20dp"
+        android:text="Facebook"
+        android:textAlignment="textStart"
+        android:textAllCaps="false"
+        android:textSize="14sp"
+        style="@style/FlatButton"
+        app:layout_constraintEnd_toStartOf="@+id/signup_google_btn"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/signup_pass_edit"
+        app:layout_constraintTop_toBottomOf="@+id/textView9" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/signup_create_acc_btn"
+        android:layout_width="157dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/greencolor_button"
+        android:fontFamily="@font/yeon_sung"
+        android:text="Create Account"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/signup_google_btn"
+        app:layout_constraintStart_toStartOf="@+id/signup_facebook_btn"
+        app:layout_constraintTop_toBottomOf="@+id/signup_google_btn" />
+
+    <TextView
+        android:id="@+id/sign_already_btnn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+
+        android:text="Already Have An Account?"
+        app:layout_constraintEnd_toEndOf="@+id/signup_create_acc_btn"
+        app:layout_constraintStart_toStartOf="@+id/signup_create_acc_btn"
+        app:layout_constraintTop_toBottomOf="@+id/signup_create_acc_btn"
+        android:textSize="15sp"
+        android:textColor="@color/green"
+
+
+        />
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
